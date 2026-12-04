@@ -1,5 +1,5 @@
 /* ============================================================
-   THE BACKDOOR ARCHIVE
+   THE REWIND
    CSC × Economics, OAU — 10 Nov 2025 → 4 Dec 2026
    Every number below is counted from the group's own export.
    ============================================================ */
@@ -411,7 +411,7 @@ const SLIDES = [
     sub: "Somebody paid for two hangout tickets and offered the spare to any guy willing to come along. The group had thoughts.",
     visual: `<div class="quote">“Na man dey do man seh!”<cite>Ayoola · 8:17am</cite></div>
       <p class="small" style="margin-top:2.2em">By 11:31pm the same man was counting tickets in Yoruba: “Wa sanwo ticket meji oje naira ona egberun mewa.”</p>`,
-    note: `622 messages that day. the second loudest day in the archive.`
+    note: `622 messages that day. the second loudest day of the year.`
   },
   {
     id: "exams", tone: "dark", accent: "gold",
@@ -464,16 +464,6 @@ const SLIDES = [
       </div>
       <p class="small" style="margin-top:2.6em;text-align:center">He answers to all six. He has to.</p>`,
     note: `the titles arrived on 22 August, his birthday, between 7am and noon.`
-  },
-  {
-    id: "cantona", tone: "paper", accent: "gold",
-    k: "THE NICKNAME", eyebrow: "Three mentions, no explanation",
-    title: "Cantona",
-    sub: "Somebody picked a nickname in July. By November it was being used as a whole sentence.",
-    visual: `<div class="quote">“Mine is supposed to be Cantona”<cite>Abdulrahman · 28 July</cite></div>
-      <div class="quote">“Cantona, you just can't 😂😂😂”<cite>Samuel M. · 16 November</cite></div>
-      <div class="quote">“Sharp. Cantona ni seh.”<cite>Benjamin · 25 November</cite></div>`,
-    note: `nobody has explained where it came from. nobody has stopped using it either.`
   },
   {
     id: "lore", tone: "paper", accent: "lilac",
@@ -638,8 +628,8 @@ function coverMarkup() {
   return `<div class="cover">
       <div>
         <p class="eb">10 NOV 2025 — 04 DEC 2026</p>
-        <h1 class="cover__t">The<br>Backdoor<br><span class="hl">Archive</span></h1>
-        <p class="cover__s">Welcome to the Backdoor Chronicles — one year of this group chat, counted and handed back to you.</p>
+        <h1 class="cover__t">The<br>Year,<br><span class="hl">Rewound</span></h1>
+        <p class="cover__s">Welcome to The Rewind — one year of this group chat, counted and handed back to you.</p>
       </div>
       <div class="cover__stats">
         <div><b>${num(D.total)}</b><span>messages</span></div>
@@ -810,11 +800,11 @@ function toast(msg) {
 }
 
 function currentSlide() { return SLIDES[index]; }
-function fileName(s) { return `backdoor-${pad(index + 1)}-${s.id}.png`; }
+function fileName(s) { return `rewind-${pad(index + 1)}-${s.id}.png`; }
 
 function shareText(s) {
   const plain = (s.title || "").replace(/<br>/g, " ").replace(/<[^>]+>/g, "");
-  return `The Backdoor Archive — ${plain.trim() || s.id}`;
+  return `The Rewind — ${plain.trim() || s.id}`;
 }
 
 async function makePng(card) {
@@ -894,7 +884,7 @@ shareBtn.addEventListener("click", async () => {
 const storyBtn = document.getElementById("storyShare");
 if (storyBtn) {
   storyBtn.addEventListener("click", async () => {
-    const text = `The Backdoor Archive — ${D.spanDays} days of CSC × Economics, counted. ${location.href.split("#")[0]}`;
+    const text = `The Rewind — ${D.spanDays} days of CSC × Economics, counted. ${location.href.split("#")[0]}`;
     if (navigator.share) {
       try { await navigator.share({ text, url: location.href.split("#")[0] }); return; } catch (e) { /* fall through */ }
     }
