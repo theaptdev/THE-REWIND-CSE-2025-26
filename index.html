@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Backdoor Archive — CSC × Economics, OAU</title>
+<meta name="description" content="390 days of the CSC × Economics backdoor group, counted.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="spine" aria-hidden="true">THE BACKDOOR ARCHIVE — CSC × ECONOMICS — OAU</div>
+
+<main class="stage">
+  <header class="topbar">
+    <div class="brand">BACKDOOR<span>/</span>ARCHIVE</div>
+    <div class="topright">
+      <button id="play" class="play" aria-label="Pause the slideshow">❚❚</button>
+      <div class="count"><span id="cur">01</span><em>/</em><span id="tot">42</span></div>
+    </div>
+  </header>
+  <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+
+  <div class="deck" id="deck" aria-live="polite"></div>
+
+  <nav class="rail" id="rail" aria-label="Cards"></nav>
+
+  <div class="tools">
+    <button class="arrow" id="prev" aria-label="Previous card">←</button>
+    <div class="acts">
+      <button class="btn btn--main" id="save">Save this card</button>
+      <button class="btn" id="share">Share</button>
+    </div>
+    <button class="arrow" id="next" aria-label="Next card">→</button>
+  </div>
+
+  <div class="nickrow" id="nickrow" hidden>
+    <label for="nick">Put your name on the last card</label>
+    <input id="nick" maxlength="18" placeholder="type your name" autocomplete="off" spellcheck="false">
+  </div>
+
+  <p class="hint" id="hint">Playing on its own · hold the card to pause · every card saves as a picture</p>
+  <button class="story-share" id="storyShare">Send the whole archive to the group</button>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
